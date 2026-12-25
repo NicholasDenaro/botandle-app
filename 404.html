@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Botandle — Redirecting...</title>
+    <script>
+      (function () {
+        var path = window.location.pathname || '/';
+        var search = window.location.search || '';
+        if (path.toLowerCase().indexOf('/garden') === 0) {
+          window.location.replace('/' + search + '#/garden');
+        } else {
+          window.location.replace('/' + search);
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
